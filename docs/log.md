@@ -5,6 +5,28 @@ title: Log
 
 Try to record what you do as you're doing it  - it's very difficult to accurately remember it later. After an interesting day of building/tinkering/researching/operating, drop pictures and notes to yourself about it here. These notes are invaluable when it comes time to document the build for others at the end. 
 
+### 2026.12.23 North walls, porch and doors
+
+Getting the north walls and porch enclosed, and doors on.
+
+![Under the roof: plywood on lumber joists, metal straps around the orange beams, string lights](images/2026-12-23-under-the-roof.jpg)
+
+*The metal straps hold the roof on*
+
+![Someone holding a tall plywood panel on the north side of the kitchen, with a long window frame leaning below](images/2026-12-23-north-panel-and-window.jpg)
+
+![Someone on a ladder at the north window, seen from the porch side of the kitchen](images/2026-12-23-window-in.jpg)
+
+![Two people working at the top of a wall panel from inside, one hanging off the rack and one standing on a chair](images/2026-12-23-fastening-a-panel.jpg)
+
+*Charlie and Gus getting it done*
+
+![A purple door with a window, set into a plywood wall](images/2026-12-23-door.jpg)
+
+![The kitchen from outside, with windows in the walls and the open porch](images/2026-12-23-outside.jpg)
+
+![Inside the kitchen, with chairs, a table, a rug and a fridge](images/2026-12-23-inside.jpg)
+
 ### 2026.12.22 More walls and kitchen plumbing v0.1
 
 ![The kitchen from the front corner, with a window in the white side wall](images/2518-front-and-window-wall.jpg)
