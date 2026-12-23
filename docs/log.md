@@ -63,3 +63,17 @@ Worth adding:
 - How is it anchored?
 - What are the wall and roof sheets, and how are they attached?
 -->
+
+### 2026.12.18 DooM goes up
+
+The very first pallet racks go up for the kitchen.
+
+![The crew standing up the first two pallet rack uprights in the desert](images/2026-12-18-first-uprights.jpg)
+
+![Three people working among the orange beams, with floor joists and the first plywood sheets down](images/2026-12-18-setting-beams.jpg)
+
+![The kitchen frame at sunset, with uprights, beams and floor joists in place](images/2026-12-18-frame-and-floor-joists.jpg)
+
+![The crew at the kitchen frame at sunset, with a long roof joist across the top](images/2026-12-18-frame-at-sunset.jpg)
+
+*Photos: Vanessa and Cat*
