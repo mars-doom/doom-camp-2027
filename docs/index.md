@@ -4,7 +4,7 @@ title: Summary
 
 # DooM Camp 27
 
-![A photo of the project](images/hero.jpg)
+![The DooM Camp kitchen, a pallet-racking frame with a raised floor, roof and walls, open at the front](images/hero.jpg)
 
 **Status:** Idea <!-- Pick one: Idea · Prototype · Working · Done · Retired -->
 

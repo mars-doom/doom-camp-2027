@@ -1,7 +1,7 @@
 # ---- Your project (fill these in once) ----
 site_name: DooM Camp 27
-site_description: One sentence about the project.
-site_author: YOUR NAME
+site_description: Building DooM Camp 2027
+site_author: Tyler Disney et al.
 site_url: https://mars-doom.github.io/doom-camp-2027/
 repo_url: https://github.com/mars-doom/doom-camp-2027
 edit_uri: edit/main/docs/

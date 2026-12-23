@@ -5,6 +5,28 @@ title: Log
 
 Try to record what you do as you're doing it  - it's very difficult to accurately remember it later. After an interesting day of building/tinkering/researching/operating, drop pictures and notes to yourself about it here. These notes are invaluable when it comes time to document the build for others at the end. 
 
+### 2026.12.22 Kitchen sink v0.1
+
+![The kitchen from the front corner, with a window in the white side wall](images/2518-front-and-window-wall.jpg)
+
+![The open front of the kitchen, with the DooM Department of Makers sign leaning on the floor edge](images/2516-front-with-doom-sign.jpg)
+
+Getting the kitchen sink v0.1 hooked up with buckets before the IBC Totes. I had both a SeaFlo foot pump and a Whale Gusher foot pump, and installed the SeaFlo first. It leaked right out of the box! I swapped it with the Whale Gusher and no leaks.
+
+![Steel sink fed by a hose and a Whale Gusher foot pump from a water jug, with a bucket under one drain](images/2540-sink-and-pump.jpg)
+
+*Pictured: the Whale Gusher foot pump, on the lower shelf.*
+
+That's a 1/2" RV freshwater hose which fits over the foot pump's connections with a hose clamp. The connection to the faucet is a 1/2" hose barb to 1/2" FIP brass connector, thread tape on the faucet. I took the diffuser parts out of the end of the faucet so flow wouldn't be restricted.
+
+Once the totes arrive I'll get it all properly connected.
+
+### 2026.12.21 West wall in a windstorm
+
+![People working on the wall panels at night under string lights](images/2513-half-wall-at-night.jpg)
+
+*Quickly putting up the West wall during a windstorm*
+
 ### 2026.12.20 Kitchen floor, roof and East wall
 
 - Frame: pallet racking, green uprights with orange beams
@@ -41,25 +63,3 @@ Worth adding:
 - How is it anchored?
 - What are the wall and roof sheets, and how are they attached?
 -->
-
-### 2026.12.21 West wall in a windstorm
-
-![People working on the wall panels at night under string lights](images/2513-half-wall-at-night.jpg)
-
-*Quickly putting up the West wall during a windstorm*
-
-### 2026.12.22 Kitchen sink v0.1
-
-![The kitchen from the front corner, with a window in the white side wall](images/2518-front-and-window-wall.jpg)
-
-![The open front of the kitchen, with the DooM Department of Makers sign leaning on the floor edge](images/2516-front-with-doom-sign.jpg)
-
-Getting the kitchen sink v0.1 hooked up with buckets before the IBC Totes. I had both a SeaFlo foot pump and a Whale Gusher foot pump, and installed the SeaFlo first. It leaked right out of the box! I swapped it with the Whale Gusher and no leaks.
-
-![Steel sink fed by a hose and a Whale Gusher foot pump from a water jug, with a bucket under one drain](images/2540-sink-and-pump.jpg)
-
-*Pictured: the Whale Gusher foot pump, on the lower shelf.*
-
-That's a 1/2" RV freshwater hose which fits over the foot pump's connections with a hose clamp. The connection to the faucet is a 1/2" hose barb to 1/2" FIP brass connector, thread tape on the faucet. I took the diffuser parts out of the end of the faucet so flow wouldn't be restricted.
-
-Once the totes arrive I'll get it all properly connected.
