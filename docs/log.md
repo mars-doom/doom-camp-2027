@@ -51,18 +51,12 @@ Notes to fill in:
 - What is each half of the space for?
 -->
 
-### yyyy.mm.dd Sink
+### 2026.12.22 Kitchen sink v0.1
 
-- Double-basin steel sink with a tap
-- Water comes from a large refillable jug through a small pump on the lower shelf
-- Orange bucket under one of the drains
+Getting the kitchen sink v0.1 hooked up with buckets before the IBC Totes. I had both a SeaFlo foot pump and a Whale Gusher foot pump, and installed the SeaFlo first. It leaked right out of the box! I swapped it with the Whale Gusher and no leaks.
 
-![Steel sink fed by a hose and small pump from a water jug, with a bucket under one drain](images/2540-sink-and-pump.jpg)
+![Steel sink fed by a hose and foot pump from a water jug, with a bucket under one drain](images/2540-sink-and-pump.jpg)
 
-<!--
-Notes to fill in:
-- Date?
-- Which pump, and what powers it?
-- Where does the waste water go for now, and what is the longer-term plan?
-- Did anything leak or need a second try?
--->
+That's a 1/2" RV freshwater hose which fits over the foot pump's connections with a hose clamp. The connection to the faucet is a 1/2" hose barb to 1/2" FIP brass connector, thread tape on the faucet. I took the diffuser parts out of the end of the faucet so flow wouldn't be restricted.
+
+Once the totes arrive I'll get it all properly connected.
