@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-# Doom Camp 2027
+# DooM Camp 27
 
 ![A photo of the project](images/hero.jpg)
 
