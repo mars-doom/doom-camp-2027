@@ -21,6 +21,27 @@ Notes to fill in:
 - How is it held down against wind?
 -->
 
+### yyyy.mm.dd Half wall and roof sheets
+
+- Half-height wall panels along one side, white on the outside and bare plywood inside
+- Roof joists still open over part of the floor
+- White sheets going down on the roof
+
+![Half-height wall seen from inside, with open roof joists casting shadows on the plywood floor](images/2477-floor-and-half-wall-inside.jpg)
+
+![The same half wall from outside, with someone working along it](images/2479-half-wall-outside.jpg)
+
+![On the roof, with white sheets on one side and open joists on the other](images/2480-roof-sheets-and-joists.jpg)
+
+![View from the roof over the parked trucks, campers and trailers](images/2484-view-from-roof.jpg)
+
+<!--
+Notes to fill in:
+- Date, and who was there?
+- What are the wall and roof sheets, and where did they come from?
+- How are the panels attached to the racking?
+-->
+
 ### yyyy.mm.dd First walls
 
 - Wall panels up along the far side, blue on part of the inside face
@@ -39,6 +60,8 @@ Notes to fill in:
 - Walls on three sides, front still open
 - Windows set into two of the walls
 - Table and chairs on one side, metal worktable on the other
+
+![Working on the wall panels at night under string lights](images/2513-half-wall-at-night.jpg)
 
 ![Front of the shelter from the corner, with a window in the white side wall](images/2518-front-and-window-wall.jpg)
 
