@@ -5,11 +5,13 @@ title: Log
 
 Try to record what you do as you're doing it  - it's very difficult to accurately remember it later. After an interesting day of building/tinkering/researching/operating, drop pictures and notes to yourself about it here. These notes are invaluable when it comes time to document the build for others at the end. 
 
-### 2026.12.22 Kitchen sink v0.1
+### 2026.12.22 More walls and kitchen plumbing v0.1
 
 ![The kitchen from the front corner, with a window in the white side wall](images/2518-front-and-window-wall.jpg)
 
 ![The open front of the kitchen, with the DooM Department of Makers sign leaning on the floor edge](images/2516-front-with-doom-sign.jpg)
+
+---
 
 Getting the kitchen sink v0.1 hooked up with buckets before the IBC Totes. I had both a SeaFlo foot pump and a Whale Gusher foot pump, and installed the SeaFlo first. It leaked right out of the box! I swapped it with the Whale Gusher and no leaks.
 
