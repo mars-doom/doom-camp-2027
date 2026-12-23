@@ -78,7 +78,9 @@ Notes to fill in:
 
 Getting the kitchen sink v0.1 hooked up with buckets before the IBC Totes. I had both a SeaFlo foot pump and a Whale Gusher foot pump, and installed the SeaFlo first. It leaked right out of the box! I swapped it with the Whale Gusher and no leaks.
 
-![Steel sink fed by a hose and foot pump from a water jug, with a bucket under one drain](images/2540-sink-and-pump.jpg)
+![Steel sink fed by a hose and a Whale Gusher foot pump from a water jug, with a bucket under one drain](images/2540-sink-and-pump.jpg)
+
+*Pictured: the Whale Gusher foot pump, on the lower shelf.*
 
 That's a 1/2" RV freshwater hose which fits over the foot pump's connections with a hose clamp. The connection to the faucet is a 1/2" hose barb to 1/2" FIP brass connector, thread tape on the faucet. I took the diffuser parts out of the end of the faucet so flow wouldn't be restricted.
 
