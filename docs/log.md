@@ -43,13 +43,13 @@ That's a 1/2" RV freshwater hose which fits over the foot pump's connections wit
 
 Once the totes arrive I'll get it all properly connected.
 
-### 2026.12.21 West wall in a windstorm
+### 2026.12.21 East wall in a windstorm
 
 ![People working on the wall panels at night under string lights](images/2513-half-wall-at-night.jpg)
 
-*Quickly putting up the West wall during a windstorm*
+*Quickly putting up the East wall during a windstorm*
 
-### 2026.12.20 Kitchen floor, roof and East wall
+### 2026.12.20 Kitchen floor, roof and West wall
 
 - Frame: pallet racking, green uprights with orange beams
 - Floor: plywood on lumber, raised off the ground
@@ -61,7 +61,7 @@ Once the totes arrive I'll get it all properly connected.
 
 ![Half-height wall seen from inside, with open roof joists casting shadows on the plywood floor](images/2477-floor-and-half-wall-inside.jpg)
 
-*First course of East wall going up*
+*First course of West wall going up*
 
 ![The same half-height wall from outside, with someone working along it](images/2479-half-wall-outside.jpg)
 
@@ -77,7 +77,7 @@ Once the totes arrive I'll get it all properly connected.
 
 ![The kitchen from the same corner as the first photo, now with a wall along the far side](images/2487-frame-and-first-back-wall.jpg)
 
-*East wall on*
+*West wall on*
 
 <!--
 Worth adding:
