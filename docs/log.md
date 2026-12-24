@@ -5,6 +5,8 @@ title: Log
 
 ### 2026.12.23 North walls, porch and doors
 
+`#build` `#kitchen_build`
+
 Getting the north walls and porch enclosed, and doors on.
 
 ![Under the roof: plywood on lumber joists, metal straps around the orange beams, string lights](images/2026-12-23-under-the-roof.jpg)
@@ -27,6 +29,8 @@ Getting the north walls and porch enclosed, and doors on.
 
 ### 2026.12.22 More walls and kitchen plumbing v0.1
 
+`#build` `#kitchen_build` `#kitchen_plumbing` `#fix`
+
 ![The kitchen from the front corner, with a window in the white side wall](images/2518-front-and-window-wall.jpg)
 
 ![The open front of the kitchen, with the DooM Department of Makers sign leaning on the floor edge](images/2516-front-with-doom-sign.jpg)
@@ -45,11 +49,15 @@ Once the totes arrive I'll get it all properly connected.
 
 ### 2026.12.21 East wall in a windstorm
 
+`#build` `#kitchen_build`
+
 ![People working on the wall panels at night under string lights](images/2513-half-wall-at-night.jpg)
 
 *Quickly putting up the East wall during a windstorm*
 
 ### 2026.12.20 Kitchen floor, roof and West wall
+
+`#build` `#kitchen_build`
 
 - Frame: pallet racking, green uprights with orange beams
 - Floor: plywood on lumber, raised off the ground
@@ -87,6 +95,8 @@ Worth adding:
 -->
 
 ### 2026.12.18 DooM goes up
+
+`#build` `#kitchen_build`
 
 The very first pallet racks go up for the kitchen.
 
