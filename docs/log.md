@@ -3,6 +3,20 @@ title: Log
 ---
 # Log
 
+### 2026.12.25 Printed drain parts
+
+`#design` `#build` `#kitchen_plumbing`
+
+Printing the drain parts to get the kitchen plumbing going.
+
+![A 3D printer starting a drain part, with the first ring on the plate](images/2026-12-25-drain-part-first-layer.jpg)
+
+![An orange funnel-shaped drain part almost finished on the 3D printer](images/2026-12-25-drain-part-printing.jpg)
+
+![Under the kitchen sink: an orange printed drain part on each bowl, joined by white pipe to a black trap over a bucket](images/2026-12-25-sink-with-drain-parts.jpg)
+
+PETG filament, no leaks, so far so good.
+
 ### 2026.12.23 North walls, porch and doors
 
 `#build` `#kitchen_build`
