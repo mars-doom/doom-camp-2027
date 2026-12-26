@@ -6,7 +6,7 @@ title: Summary
 
 ![The DooM Camp kitchen, a pallet-racking frame with a raised floor, roof and walls, open at the front](images/hero.jpg)
 
-**Status:** Idea <!-- Pick one: Idea · Prototype · Working · Done · Retired -->
+**Status:** In construction <!-- Usual choices: Idea · Prototype · Working · Done · Retired -->
 
 **Maker:** DooM · Mars College Dept of Makers, 2027
 
