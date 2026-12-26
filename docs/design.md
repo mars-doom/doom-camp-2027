@@ -6,6 +6,8 @@ title: Design
 
 ## Kitchen plumbing
 
+The salvaged sink assembly had a non-standard drain thread size, so we 3D printed a drain compatible with the p-trap parts.
+
 ### Drain
 
 ![An orange funnel-shaped drain part almost finished on the 3D printer](images/2026-12-25-drain-part-printing.jpg)
