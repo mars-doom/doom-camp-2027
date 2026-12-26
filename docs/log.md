@@ -13,6 +13,8 @@ Printing the drain parts to get the kitchen plumbing going.
 
 ![An orange funnel-shaped drain part almost finished on the 3D printer](images/2026-12-25-drain-part-printing.jpg)
 
+Print file: [drain-body3-draft.gcode.3mf](https://github.com/mars-doom/doom-camp-2027/blob/main/files/drain-body3-draft.gcode.3mf)
+
 ![Under the kitchen sink: an orange printed drain part on each bowl, joined by white pipe to a black trap over a bucket](images/2026-12-25-sink-with-drain-parts.jpg)
 
 PETG filament, no leaks, so far so good.
