@@ -27,6 +27,12 @@ Getting the north walls and porch enclosed, and doors on.
 
 ![Inside the kitchen, with chairs, a table, a rug and a fridge](images/2026-12-23-inside.jpg)
 
+The completed exterior walls, going all the way up.
+
+![The kitchen at dusk from the door side, with plywood walls up to the roof line](images/2026-12-23-walls-door-side.jpg)
+
+![The kitchen at dusk from the other side, with tall white and plywood walls](images/2026-12-23-walls-far-side.jpg)
+
 ### 2026.12.22 More walls and kitchen plumbing v0.1
 
 `#build` `#kitchen_build` `#kitchen_plumbing` `#fix`
