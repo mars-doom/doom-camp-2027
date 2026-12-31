@@ -3,9 +3,9 @@ title: Log
 ---
 # Log
 
-### 2026.12.31 Pallet rack construction
+### 2026.12.31 Workshop construction begins
 
-`#build`
+`#build` `#workshop_build` `#pallet_rack_construction`
 
 1. Put up the first pair of uprights and get them oriented correctly. Set the first pair with 4 beams.
 2. On the next upright, get the spacing right first. It depends, but aim for about 8 ft face to face. Check that.
