@@ -3,6 +3,24 @@ title: Log
 ---
 # Log
 
+### 2026.12.31 Steps, roof tarp, greywater
+
+`#build` `#kitchen_build` `#kitchen_plumbing`
+
+The stairs are for fun roof access.
+
+![Wooden steps with a long handrail running up the side of the kitchen to the roof, with a white tank beside them](images/2026-12-31-steps-to-the-roof.jpg)
+
+The tarp is to try to waterproof the roof, obviously.
+
+![A blue and white printed tarp covering the kitchen roof, held down with boards, with mountains behind](images/2026-12-31-blue-roof-tarp.jpg)
+
+![A red printed tarp on the other section of the kitchen roof, with solar panels and campers behind](images/2026-12-31-red-roof-tarp.jpg)
+
+The greywater needed a pit for the sink to drain into.
+
+![A caged white tank set into a pit in the sand, under the kitchen window by the sink](images/2026-12-31-greywater-tank-in-pit.jpg)
+
 ### 2026.12.31 Workshop construction begins
 
 `#build` `#workshop_build` `#pallet_rack_construction`
