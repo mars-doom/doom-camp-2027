@@ -29,6 +29,12 @@ This is as far as we got for the day. A windy storm is coming in, so we added ex
 
 ![The row of uprights with long 2x boards crossed in X braces between them, the crew working at both ends](images/2026-12-31-x-bracing-for-the-storm.jpg)
 
+**Floor joists**
+
+The floor joists, you've got to kind of fiddle around with them. You put one that's bolted to the uprights, on top of the beams. Then you'll have two long ones that are just kind of patched together: a 16 and then another 16 and another 16, overhung by about 2 ft. Where the seam is going to be, you have a double, so that's just 16s and 8s, whatever, so that you have a double joist and can overlap it.
+
+![Lumber floor joists across the low orange beams, with the first strip of plywood decking laid on top](images/2026-12-31-floor-joists-and-first-decking.jpg)
+
 ### 2026.12.25 Printed drain parts
 
 `#design` `#build` `#kitchen_plumbing`
