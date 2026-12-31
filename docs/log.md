@@ -3,6 +3,28 @@ title: Log
 ---
 # Log
 
+### 2026.12.31 Pallet rack construction
+
+`#build`
+
+1. Put up the first pair of uprights and get them oriented correctly. Set the first pair with 4 beams.
+2. On the next upright, get the spacing right first. It depends, but aim for about 8 ft face to face. Check that.
+3. Line it up by eye.
+4. Square the bay by checking the diagonals. Make sure it's all good.
+5. Once you have 2 or 3 bays in a row, put up the cross bracing.
+
+![Green pallet rack uprights standing in the sand with orange beams set low, a wooden dome and a trailer behind](images/2026-12-31-first-uprights-and-beams.jpg)
+
+![The first bays of uprights joined by orange beams, with a 2x4 leaning across one bay](images/2026-12-31-first-bays.jpg)
+
+![More bays of uprights up, each held with a temporary 2x brace, beside the kitchen](images/2026-12-31-more-bays-with-braces.jpg)
+
+![Upright frames laid out flat on the sand for the next row, with campers and mountains behind](images/2026-12-31-frames-laid-out.jpg)
+
+![A full row of uprights with diagonal 2x braces, the crew underneath and one person up on the beams](images/2026-12-31-full-row-braced.jpg)
+
+![The braced row from further back, with more frames laid out on the sand in front](images/2026-12-31-setting-upper-beams.jpg)
+
 ### 2026.12.25 Printed drain parts
 
 `#design` `#build` `#kitchen_plumbing`
