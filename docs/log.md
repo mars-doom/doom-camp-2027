@@ -25,6 +25,10 @@ title: Log
 
 ![The braced row from further back, with more frames laid out on the sand in front](images/2026-12-31-setting-upper-beams.jpg)
 
+This is as far as we got for the day. A windy storm is coming in, so we added extra cross bracing to make sure the structure stays up until we can get the rest of it put together.
+
+![The row of uprights with long 2x boards crossed in X braces between them, the crew working at both ends](images/2026-12-31-x-bracing-for-the-storm.jpg)
+
 ### 2026.12.25 Printed drain parts
 
 `#design` `#build` `#kitchen_plumbing`
